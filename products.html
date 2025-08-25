@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="todo.html">To-Do List</a>
+      <a href="products.html">Products</a>
+    </nav>
+  </header>
+
+  <section class="controls">
+    <label for="filter">Filter by:</label>
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="fashion">Fashion</option>
+      <option value="electronics">Electronics</option>
+    </select>
+
+    <label for="sort">Sort by:</label>
+    <select id="sort">
+      <option value="none">None</option>
+      <option value="price">Price</option>
+      <option value="rating">Rating</option>
+    </select>
+  </section>
+
+  <section id="product-list" class="product-list"></section>
+</body>
+</html>
